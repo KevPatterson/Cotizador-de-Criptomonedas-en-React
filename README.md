@@ -1,96 +1,85 @@
-# Cotizador de Criptomonedas 💰🚀  
-**"Cotiza tus criptomonedas en tiempo real con estilo y precisión"**
+<div align="center">
+
+# 💰 Cotizador de Criptomonedas
+
+### Consulta valores de criptomonedas frente a monedas fiduciarias
+
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![CryptoCompare](https://img.shields.io/badge/API-CryptoCompare-2F81F7?style=for-the-badge)](https://www.cryptocompare.com/)
+
+**Aplicación web para consultar precios y variaciones de criptomonedas mediante la API de CryptoCompare.**
+
+</div>
 
 ---
 
-## Descripción del proyecto 📖✨
+## Descripción
 
-Este proyecto es una aplicación web que permite a los usuarios cotizar el valor de diferentes criptomonedas en tiempo real. Con un diseño atractivo y una interfaz amigable, los usuarios pueden seleccionar su moneda base y la criptomoneda que desean cotizar para obtener:
+El cotizador permite seleccionar una moneda de referencia y una criptomoneda para consultar su cotización. La aplicación solicita los datos al servicio de CryptoCompare y muestra la información obtenida en una interfaz de React.
 
-- ✅ Precio actual.
-- 📊 Precio más alto y más bajo del día.
-- 📈 Variaciones en las últimas 24 horas.
+## Información consultada
 
----
+- Precio de la criptomoneda en la moneda elegida.
+- Precio máximo y mínimo del día, según la respuesta de la API.
+- Variación porcentual de las últimas 24 horas.
+- Datos de cotización devueltos por el proveedor.
 
-## Instalación 🛠️💻
+Los datos dependen de la disponibilidad y las condiciones de la API externa. No constituyen asesoramiento ni una recomendación de inversión.
 
-Sigue estos pasos para instalar y ejecutar el proyecto localmente:
+## Tecnologías
 
-1. **Clona este repositorio en tu máquina local:**
-   ```bash
-   git clone https://github.com/tuusuario/cotizador-criptomonedas.git
-   ```
-2. **Accede al directorio del proyecto:**
-   ```bash
-   cd cotizador-criptomonedas
-   ```
-3. **Instala las dependencias necesarias con npm o yarn:**
-   ```bash
-   npm install
-   ```
-   o
-   ```bash
-   yarn install
-   ```
+- **React 18:** interfaz y estado de la aplicación.
+- **Vite 6:** servidor de desarrollo y build.
+- **Emotion:** estilos mediante componentes.
+- **CryptoCompare API:** fuente externa de precios.
 
----
+## 🚀 Instalación
 
-## Instrucciones para ejecutar el proyecto 🖥️⚙️
+### Requisitos
 
-1. **Inicia el servidor de desarrollo:**
-   ```bash
-   npm run dev
-   ```
-   
-2. **Abre tu navegador y navega a** `http://localhost:3000` **para visualizar la aplicación.**
+- Node.js 18 o superior.
+- npm.
 
----
+### Ejecutar localmente
 
-## Características y funcionalidades ✨🔥
+~~~bash
+git clone https://github.com/KevPatterson/Cotizador-de-Criptomonedas-en-React.git
+cd Cotizador-de-Criptomonedas-en-React
+npm install
+npm run dev
+~~~
 
-- 🌍 **Selección de moneda base:** Permite elegir entre diferentes monedas como USD, EUR, entre otras.
-- 💎 **Selección de criptomonedas:** Acceso a una lista de las principales criptomonedas.
-- 💹 **Precios en tiempo real:** Obtén el precio actualizado de la criptomoneda seleccionada.
-- 📋 **Detalles adicionales:**
-  - 🔝 Precio más alto del día.
-  - 🔻 Precio más bajo del día.
-  - 📉 Variación porcentual en las últimas 24 horas.
-  - ⏳ Última actualización.
-- 🖥️ **Interfaz moderna y responsiva:** Diseñada para adaptarse a diferentes dispositivos y tamaños de pantalla.
+Abre la dirección que indique Vite en la terminal (normalmente `http://localhost:5173`).
 
----
+### Scripts
 
-## Tecnologías utilizadas 🛠️✨
+~~~bash
+npm run dev      # Servidor de desarrollo
+npm run build    # Compilación de producción
+npm run preview  # Vista previa del build
+npm run lint     # Revisión con ESLint
+~~~
 
-Este proyecto fue desarrollado utilizando las siguientes tecnologías:
+## Funcionamiento
 
-- ⚛️ **React:** Framework de JavaScript para la construcción de interfaces de usuario.
-- 💅 **Styled Components:** Librería para el manejo de estilos en React.
-- 🎨 **Emotion:** Herramienta para escribir CSS directamente en componentes de JavaScript.
-- 🌐 **API de CryptoCompare:** Proporciona datos actualizados sobre criptomonedas.
-- 🖋️ **HTML5 y CSS3:** Para la estructura y estilos básicos.
-- 🧩 **JavaScript (ES6+):** Para toda la lógica del proyecto.
+1. Selecciona la moneda de referencia.
+2. Selecciona la criptomoneda que deseas consultar.
+3. La aplicación realiza una solicitud a CryptoCompare.
+4. Revisa el precio y los datos de variación devueltos.
+
+## Consideraciones
+
+- Requiere conexión a Internet para consultar los datos.
+- Los valores pueden cambiar y pueden existir retrasos o límites en el servicio externo.
+- Una respuesta de API no debe interpretarse como garantía de precio ejecutable en un mercado.
 
 ---
 
-## Cómo contribuir 🤝🌟
+<div align="center">
 
-¡Tu contribución es bienvenida! Sigue estos pasos para contribuir al proyecto:
+Desarrollado por **[Kevin Reinaldo Patterson Forján](https://github.com/KevPatterson)**
 
-1. 🔀 **Haz un fork del repositorio.**
-2. 🚧 **Crea una nueva rama para tu contribución:**
-   ```bash
-   git checkout -b mi-nueva-funcionalidad
-   ```
-3. 🛠️ **Realiza los cambios necesarios en tu rama.**
-4. 📌 **Confirma los cambios:**
-   ```bash
-   git commit -m "Agrega una nueva funcionalidad"
-   ```
-5. 📤 **Sube los cambios a tu repositorio:**
-   ```bash
-   git push origin mi-nueva-funcionalidad
-   ```
-6. 📨 **Abre un Pull Request (PR) en este repositorio.**
+[Repositorio](https://github.com/KevPatterson/Cotizador-de-Criptomonedas-en-React)
 
+</div>
